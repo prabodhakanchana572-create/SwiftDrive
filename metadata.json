@@ -1,0 +1,8 @@
+{
+  "name": "SwiftDrive Rentals - Negombo Sri Lanka",
+  "description": "Multi-page car rental web application for SwiftDrive Rentals in Negombo and BIA Airport, Sri Lanka. Features fleet catalog across economy, SUV, van, luxury, and EV categories with date conflict checking, branch selection, and multi-tier role dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
